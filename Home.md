@@ -1,1 +1,1 @@
-Welcome to the my_history_v2 wiki!
+# My History of Scoutingプロジェクト
